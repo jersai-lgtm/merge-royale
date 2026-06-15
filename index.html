@@ -5,31 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Merge Royale</title>
 <style>
-:root{--bg:#14132b;--line:#383563;--gold:#f5c451;--gold-soft:#b9933a;--ink:#e8e6f5;--muted:#9a96bf}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
-.wrap{max-width:420px;margin:0 auto;padding:16px 14px 26px;display:flex;flex-direction:column;align-items:center;gap:12px}
-h1{margin:0;font-family:Georgia,serif;font-weight:700;font-size:26px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
-.sub{margin:2px 0 0;font-size:12px;color:var(--muted);text-align:center}
-#stats{display:flex;gap:18px;font-size:14px;color:var(--muted)}#stats b{color:var(--ink)}
-#game{width:100%;max-width:380px;height:640px}#game canvas{border-radius:14px}
-.controls{display:flex;gap:10px;width:100%;max-width:340px}
-button{flex:1;cursor:pointer;border-radius:12px;padding:13px 10px;font-size:15px;font-weight:600;border:1px solid transparent}
-button:active{transform:translateY(1px)}
-.primary{background:var(--gold);color:#241c05;border-color:var(--gold-soft)}
-.ghost{background:transparent;color:var(--muted);border-color:var(--line)}
-.hint{max-width:344px;text-align:center;font-size:11.5px;line-height:1.55;color:var(--muted);margin:0}
-.hint b{color:var(--gold)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#06051a;display:flex;justify-content:center;align-items:center;min-height:100vh;-webkit-tap-highlight-color:transparent;overflow:hidden}
+#game{width:380px;max-width:100vw}
+#game canvas{display:block;border-radius:18px;box-shadow:0 0 40px rgba(109,40,217,0.35)}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header style="text-align:center"><h1>Merge Royale</h1><p class="sub">ton roster — projet local</p></header>
-<div id="stats"></div>
 <div id="game"></div>
-<div class="controls"><button id="summon" class="primary">✨ Invoquer</button><button id="reset" class="ghost">↺ Recommencer</button></div>
-<p class="hint">🏹 mono-cible · ❄️ ralentit · 🔥 zone + brûlure · ⚡ foudre en chaîne · 🛡️ gros coup · 🪤 piège. Fusionne 2 mêmes types pour monter en niveau.</p>
-</div>
 <script type="module" src="/src/main.js"></script>
 </body>
 </html>

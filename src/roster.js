@@ -1,12 +1,10 @@
 // ===== Constantes de jeu =====
 export const W = 380, H = 640;
-export const COLS = 5, ROWS = 3, CELL = 60, GAP = 9, CW = CELL + GAP;
-export const LANEY = 80, GATEX = 46, SPAWNX = 372;
+export const COLS = 5, ROWS = 4, CELL = 56, GAP = 8, CW = CELL + GAP; // CW = 64
+export const LANEY = 155, GATEX = 46, SPAWNX = 372;
 export const MANA_MAX = 10, SUMMON_COST = 3, MANA_REGEN = 1.4;
 
 // ===== Le ROSTER : une ligne = un type. Ajoute / modifie ici. =====
-// idle / atk = plages de frames dans la sprite sheet (a, b inclus).
-// Si une anim rend mal, ouvre public/assets/sprite_<type>.png, compte les cases et ajuste.
 export const FRAMES = {
   archer:[191,191], frost:[269,185], fire:[231,183],
   zeus:[197,212], brute:[184,208], trap:[196,193], dragon:[213,178],
